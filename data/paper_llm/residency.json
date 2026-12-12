@@ -1,0 +1,148 @@
+{
+  "started_utc": "2026-12-10T06:13:13+00:00",
+  "server_version": "0.40.19",
+  "kernel": "6.18.54-061854-generic",
+  "task_id": "A-0001",
+  "source": "post-request /api/ps",
+  "intent_options": {
+    "temperature": 0.0,
+    "num_predict": 96,
+    "num_ctx": 2048
+  },
+  "direct_options": {
+    "temperature": 0,
+    "num_predict": 300,
+    "num_ctx": 3072
+  },
+  "think": false,
+  "stream": false,
+  "models": {
+    "qwen08b": {
+      "tag": "qwen3.5:0.8b",
+      "digest": "de63045f29755d4721c09d54c9b45c2dadb644f4fd7d604d4cac90d96049971c",
+      "disk_bytes": 1322069277,
+      "quantization": "Q8_0",
+      "intent": {
+        "sampled_utc": "2026-12-10T06:13:16+00:00",
+        "context_length": 2048,
+        "size_bytes": 538181630,
+        "size_vram_bytes": 538181630
+      },
+      "direct": {
+        "sampled_utc": "2026-12-10T06:13:18+00:00",
+        "context_length": 3072,
+        "size_bytes": 541327358,
+        "size_vram_bytes": 541327358
+      }
+    },
+    "qwen2b": {
+      "tag": "qwen3.5:2b",
+      "digest": "0689d44085e06d165161a8a9a1731344278cfb5aade63a3c3dbdb48ab54b130a",
+      "disk_bytes": 2683396812,
+      "quantization": "Q8_0",
+      "intent": {
+        "sampled_utc": "2026-12-10T06:13:20+00:00",
+        "context_length": 2048,
+        "size_bytes": 2337212987,
+        "size_vram_bytes": 2337212987
+      },
+      "direct": {
+        "sampled_utc": "2026-12-10T06:13:23+00:00",
+        "context_length": 3072,
+        "size_bytes": 2350844475,
+        "size_vram_bytes": 2350844475
+      }
+    },
+    "qwen4b": {
+      "tag": "qwen3:4b",
+      "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+      "disk_bytes": 2497293931,
+      "quantization": "Q4_K_M",
+      "intent": {
+        "sampled_utc": "2026-12-10T06:13:25+00:00",
+        "context_length": 2048,
+        "size_bytes": 2876160081,
+        "size_vram_bytes": 2876160081
+      },
+      "direct": {
+        "sampled_utc": "2026-12-10T06:13:27+00:00",
+        "context_length": 3072,
+        "size_bytes": 3028203601,
+        "size_vram_bytes": 3028203601
+      }
+    },
+    "qwen9b": {
+      "tag": "qwen3.5:9b",
+      "digest": "56671c2ab9385f9cfcb404638e32cd62d88e3501d44822208363c010179a3c90",
+      "disk_bytes": 6550825550,
+      "quantization": "Q4_K_M",
+      "intent": {
+        "sampled_utc": "2026-12-10T06:13:32+00:00",
+        "context_length": 2048,
+        "size_bytes": 5537131396,
+        "size_vram_bytes": 5537131396
+      },
+      "direct": {
+        "sampled_utc": "2026-12-10T06:13:35+00:00",
+        "context_length": 3072,
+        "size_bytes": 5571734404,
+        "size_vram_bytes": 5571734404
+      }
+    },
+    "qwen27b": {
+      "tag": "qwen3.8:27b-q8_0",
+      "digest": "8f5fb6b71ea00052cbe8545738c55ce61112c4e571cb60ca4dad00b131766039",
+      "disk_bytes": 29978242050,
+      "quantization": "Q8_0",
+      "intent": {
+        "sampled_utc": "2026-12-10T06:13:50+00:00",
+        "context_length": 2048,
+        "size_bytes": 27936193248,
+        "size_vram_bytes": 27936193248
+      },
+      "direct": {
+        "sampled_utc": "2026-12-10T06:14:03+00:00",
+        "context_length": 3072,
+        "size_bytes": 28004350688,
+        "size_vram_bytes": 28004350688
+      }
+    },
+    "gemma1b": {
+      "tag": "gemma3:1b",
+      "digest": "97558784bdc9175075a72655bf360b15da17df6b3b9e5182af9f8c0c8e58ba7c",
+      "disk_bytes": 806067407,
+      "quantization": "Q4_K_M",
+      "intent": {
+        "sampled_utc": "2026-12-10T06:14:05+00:00",
+        "context_length": 2048,
+        "size_bytes": 877721026,
+        "size_vram_bytes": 877721026
+      },
+      "direct": {
+        "sampled_utc": "2026-12-10T06:14:07+00:00",
+        "context_length": 3072,
+        "size_bytes": 878769602,
+        "size_vram_bytes": 878769602
+      }
+    },
+    "gemmae2b": {
+      "tag": "gemma3n:e2b",
+      "digest": "dae166dc6a5e93061da12b75b887ce7c72cb91785d547b88c7503047f8411ffd",
+      "disk_bytes": 7836324540,
+      "quantization": "Q4_K_M",
+      "intent": {
+        "sampled_utc": "2026-12-10T06:14:14+00:00",
+        "context_length": 2048,
+        "size_bytes": 2373703433,
+        "size_vram_bytes": 2373703433
+      },
+      "direct": {
+        "sampled_utc": "2026-12-10T06:14:20+00:00",
+        "context_length": 3072,
+        "size_bytes": 2374752009,
+        "size_vram_bytes": 2374752009
+      }
+    }
+  },
+  "finished_utc": "2026-12-10T06:14:20+00:00"
+}

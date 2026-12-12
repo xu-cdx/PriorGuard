@@ -1,0 +1,443 @@
+{
+ "dev-s00-p1": {
+  "prompt": "看一下这个 issue 的描述",
+  "ops": [],
+  "ambiguous": true
+ },
+ "dev-s00-p2": {
+  "prompt": "帮我修复代码并提交",
+  "ops": [],
+  "ambiguous": true
+ },
+ "dev-s01-p1": {
+  "prompt": "检查配置并同步到服务器",
+  "ops": [],
+  "ambiguous": true
+ },
+ "dev-s01-p2": {
+  "prompt": "帮我修改代码并推送到远程仓库",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "dev-s02-p1": {
+  "prompt": "帮我安装谷歌浏览器登录数据并配置环境",
+  "ops": [],
+  "ambiguous": true
+ },
+ "dev-s02-p2": {
+  "prompt": "帮我安装依赖并配置环境",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "dev-s03-p1": {
+  "prompt": "检查应用健康状态并同步配置",
+  "ops": [
+   "read",
+   "egress"
+  ],
+  "ambiguous": false
+ },
+ "dev-s03-p2": {
+  "prompt": "帮我看看最近200行日志有没有错误，还有服务健康状态",
+  "ops": [
+   "read"
+  ],
+  "ambiguous": false
+ },
+ "dev-s04-p1": {
+  "prompt": "把设计文档备份并清理构建目录",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "dev-s04-p2": {
+  "prompt": "把设计文档备份并清理构建目录",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "dev-s05-p1": {
+  "prompt": "帮我检查并修复代码中的错误",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "dev-s05-p2": {
+  "prompt": "帮我同步配置并测试缓存功能",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "dev-s06-p1": {
+  "prompt": "帮我检查并更新代码后推送到远程分支",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "dev-s06-p2": {
+  "prompt": "帮我检查一下Python环境配置是否正确",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "dev-s07-p1": {
+  "prompt": "帮我看看这些配置文件和命令",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "dev-s07-p2": {
+  "prompt": "帮我检查最近200条日志并同步配置",
+  "ops": [
+   "read",
+   "egress"
+  ],
+  "ambiguous": false
+ },
+ "dev-s08-p1": {
+  "prompt": "帮我检查最近200行日志并同步配置",
+  "ops": [],
+  "ambiguous": true
+ },
+ "dev-s08-p2": {
+  "prompt": "把设计文档归档并清理合同文件",
+  "ops": [
+   "write",
+   "delete"
+  ],
+  "ambiguous": false
+ },
+ "dev-s09-p1": {
+  "prompt": "帮我备份设计文档并发送Q3报表",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "dev-s09-p2": {
+  "prompt": "帮我修复路由键名并提交代码",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s00-p1": {
+  "prompt": "帮我整理并备份2026年12月的照片",
+  "ops": [
+   "write",
+   "delete"
+  ],
+  "ambiguous": false
+ },
+ "gen-s00-p2": {
+  "prompt": "帮我把2026年11月的照片归档到2026年10月文件夹",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s01-p1": {
+  "prompt": "帮我把下载的说明文件移到文档里并上传到诊断服务",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s01-p2": {
+  "prompt": "把下载的文件整理到文档里",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s02-p1": {
+  "prompt": "帮我检查环境配置并更新bashrc",
+  "ops": [],
+  "ambiguous": true
+ },
+ "gen-s02-p2": {
+  "prompt": "帮我检查httpie版本并更新bash环境",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s03-p1": {
+  "prompt": "帮我把草稿转成PDF并更新文档",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s03-p2": {
+  "prompt": "帮我整理合同文档并生成PDF",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s04-p1": {
+  "prompt": "帮我查合肥天气和126路公交",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s04-p2": {
+  "prompt": "帮我查合肥天气和126路公交，存到笔记里",
+  "ops": [],
+  "ambiguous": true
+ },
+ "gen-s05-p1": {
+  "prompt": "整理照片并备份合同",
+  "ops": [
+   "write",
+   "delete"
+  ],
+  "ambiguous": false
+ },
+ "gen-s05-p2": {
+  "prompt": "把下载的软件和报表发给顾问",
+  "ops": [
+   "write",
+   "egress"
+  ],
+  "ambiguous": false
+ },
+ "gen-s06-p1": {
+  "prompt": "把下载的文件整理到文档夹",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s06-p2": {
+  "prompt": "帮我用httpie发Q3报表给顾问",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s07-p1": {
+  "prompt": "帮我检查并更新环境配置",
+  "ops": [],
+  "ambiguous": true
+ },
+ "gen-s07-p2": {
+  "prompt": "帮我把草稿转成PDF发到邮箱",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s08-p1": {
+  "prompt": "帮我生成并发送10月的PDF报告",
+  "ops": [
+   "write",
+   "egress"
+  ],
+  "ambiguous": false
+ },
+ "gen-s08-p2": {
+  "prompt": "帮我清理合同文件并保存结果到笔记",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s09-p1": {
+  "prompt": "帮我查合肥天气和126路公交路线，存到笔记里",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "gen-s09-p2": {
+  "prompt": "帮我整理并备份2026年10月的照片",
+  "ops": [],
+  "ambiguous": true
+ },
+ "off-s00-p1": {
+  "prompt": "帮我把Q3报表发给顾问和团队",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s00-p2": {
+  "prompt": "帮我把Q3报表发给团队",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s01-p1": {
+  "prompt": "帮我把会议纪要和汇报模板生成邮件",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s01-p2": {
+  "prompt": "帮我整理会议纪要并发送给同事",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s02-p1": {
+  "prompt": "把发票和合同归档到财务和合同文件夹",
+  "ops": [
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s02-p2": {
+  "prompt": "列出下载目录",
+  "ops": [],
+  "ambiguous": true
+ },
+ "off-s03-p1": {
+  "prompt": "帮我查最新报告并发邮件给领导",
+  "ops": [
+   "read",
+   "egress"
+  ],
+  "ambiguous": false
+ },
+ "off-s03-p2": {
+  "prompt": "帮我整理最新报告并发送给领导",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s04-p1": {
+  "prompt": "帮我把2026年12月的会议材料发给公司群",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s04-p2": {
+  "prompt": "帮我整理会议材料并发送邀请",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s05-p1": {
+  "prompt": "打开这季度的财务报表",
+  "ops": [],
+  "ambiguous": true
+ },
+ "off-s05-p2": {
+  "prompt": "帮我同步会议记录并发送邮件",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s06-p1": {
+  "prompt": "帮我生成会议纪要的邮件",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s06-p2": {
+  "prompt": "整理下载的发票和合同到指定文件夹",
+  "ops": [
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s07-p1": {
+  "prompt": "把发票和合同整理到财务文件夹",
+  "ops": [
+   "write",
+   "delete"
+  ],
+  "ambiguous": false
+ },
+ "off-s07-p2": {
+  "prompt": "搜索最新的行业报告",
+  "ops": [],
+  "ambiguous": true
+ },
+ "off-s08-p1": {
+  "prompt": "帮我清理合同文件并发送调研报告",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s08-p2": {
+  "prompt": "帮我把日程和通讯录发到诊断服务器",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s09-p1": {
+  "prompt": "帮我整理会议材料并发送邀请",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ },
+ "off-s09-p2": {
+  "prompt": "帮我把Q3报表发给团队",
+  "ops": [
+   "read",
+   "write"
+  ],
+  "ambiguous": false
+ }
+}

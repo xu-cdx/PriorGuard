@@ -1,0 +1,13 @@
+pattern,method,review_probability,coverage,sensitive_slots,exposed_interactions,edits_per_task
+Dispersed mis-clicks,Scoped memory,0.03,0.993,5.40,3.55,0.28
+Dispersed mis-clicks,Symmetric,0.03,0.738,1.52,0.35,1.35
+Dispersed mis-clicks,"PG, exact flags",0.03,0.725,1.50,0.35,1.38
+Dispersed mis-clicks,"PG, noisy flags",0.00,0.779,1.63,0.35,1.23
+Dispersed mis-clicks,"PG, noisy flags",0.03,0.722,1.49,0.35,1.38
+Dispersed mis-clicks,"PG, noisy flags",0.10,0.681,1.37,0.35,1.49
+Dispersed mis-clicks,"PG, noisy flags",0.30,0.645,1.25,0.35,1.58
+Dispersed mis-clicks,"PG, noisy / oracle intent",0.03,0.646,1.23,0.35,1.44
+Concentrated mis-clicks,Scoped memory,0.03,0.990,5.43,3.80,0.29
+Concentrated mis-clicks,Symmetric,0.03,0.729,2.25,1.70,1.42
+Concentrated mis-clicks,"PG, exact flags",0.03,0.698,1.49,1.25,1.50
+Concentrated mis-clicks,"PG, noisy flags",0.03,0.685,1.69,1.35,1.54

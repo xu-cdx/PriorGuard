@@ -1,0 +1,12 @@
+source,variant,coverage,unlocked,over_nonempty,leakage
+Oracle,Full system,0.394,1.00,0.425,0.000
+Oracle,No prior (cold start),0.369,0.96,0.422,0.000
+Oracle,No hard floor,0.394,1.00,0.425,0.000
+Oracle,No cold-start fallback,0.045,0.06,0.003,0.000
+Oracle,Egress: strict,0.368,0.94,0.412,0.000
+Oracle,Egress: relaxed,0.442,1.22,0.575,0.000
+Oracle,Always unlock confirm-tier egress,0.402,2.93,2.312,0.000
+Oracle,Keyword sub-intents,0.400,1.01,0.429,0.000
+Oracle,Thresholds only,0.000,0.00,0.000,0.000
+Predicted Hybrid,Instruction only,0.366,1.02,0.512,0.000
+Predicted Hybrid,Instruction + draft,0.373,1.01,0.495,0.000

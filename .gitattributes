@@ -1,0 +1,2 @@
+*.csv text eol=lf
+data/paper_llm/qwen27b_manifest.json -text

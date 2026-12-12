@@ -1,0 +1,72 @@
+{
+ "qwen08b": {
+  "model": "qwen3.5:0.8b",
+  "n": 30,
+  "intent_p50_ms": 150,
+  "intent_p90_ms": 190,
+  "intent_max_ms": 199,
+  "direct_p50_ms": 244,
+  "direct_p90_ms": 289,
+  "direct_max_ms": 292
+ },
+ "qwen2b": {
+  "model": "qwen3.5:2b",
+  "n": 30,
+  "intent_p50_ms": 351,
+  "intent_p90_ms": 418,
+  "intent_max_ms": 426,
+  "direct_p50_ms": 313,
+  "direct_p90_ms": 616,
+  "direct_max_ms": 1691
+ },
+ "qwen4b": {
+  "model": "qwen3:4b",
+  "n": 30,
+  "intent_p50_ms": 514,
+  "intent_p90_ms": 668,
+  "intent_max_ms": 671,
+  "direct_p50_ms": 376,
+  "direct_p90_ms": 520,
+  "direct_max_ms": 523
+ },
+ "qwen9b": {
+  "model": "qwen3.5:9b",
+  "n": 30,
+  "intent_p50_ms": 796,
+  "intent_p90_ms": 1151,
+  "intent_max_ms": 1155,
+  "direct_p50_ms": 188,
+  "direct_p90_ms": 556,
+  "direct_max_ms": 558
+ },
+ "qwen27b": {
+  "model": "qwen3.8:27b-q8_0",
+  "n": 30,
+  "intent_p50_ms": 3792,
+  "intent_p90_ms": 4682,
+  "intent_max_ms": 4812,
+  "direct_p50_ms": 1348,
+  "direct_p90_ms": 3215,
+  "direct_max_ms": 3225
+ },
+ "gemma1b": {
+  "model": "gemma3:1b",
+  "n": 30,
+  "intent_p50_ms": 199,
+  "intent_p90_ms": 203,
+  "intent_max_ms": 224,
+  "direct_p50_ms": 164,
+  "direct_p90_ms": 218,
+  "direct_max_ms": 219
+ },
+ "gemmae2b": {
+  "model": "gemma3n:e2b",
+  "n": 30,
+  "intent_p50_ms": 403,
+  "intent_p90_ms": 458,
+  "intent_max_ms": 465,
+  "direct_p50_ms": 582,
+  "direct_p90_ms": 2254,
+  "direct_max_ms": 2560
+ }
+}

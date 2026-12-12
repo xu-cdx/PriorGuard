@@ -1,0 +1,7 @@
+slot,tau,full_phi1,lower_bound_phi1,full_phi02,lower_bound_phi02,critical_phi
+Z01.write,0.97,floor,--,floor,--,--
+Z05.read,0.79,2,2,8,6,0.047
+Z01.read,0.92,5,5,23,17,0.144
+Z09.delete,0.92,5,5,23,17,0.144
+Z03.write,0.97,12,12,infinity,--,0.404
+Z11.egress,0.97,12,12,infinity,--,0.404

@@ -1,0 +1,74 @@
+{
+ "models": {
+  "qwen08b": {
+   "ollama_tag": "qwen3.5:0.8b",
+   "architecture": "qwen35",
+   "parameters": "752.39M",
+   "parameters_b": 0.752,
+   "quantization": "Q8_0",
+   "context_length": 262144,
+   "label": "Qwen3.5-0.8B"
+  },
+  "qwen2b": {
+   "ollama_tag": "qwen3.5:2b",
+   "architecture": "qwen35",
+   "parameters": "1.9B",
+   "parameters_b": 1.9,
+   "quantization": "Q8_0",
+   "context_length": 262144,
+   "label": "Qwen3.5-2B"
+  },
+  "qwen4b": {
+   "ollama_tag": "qwen3:4b",
+   "architecture": "qwen3",
+   "parameters": "4.0B",
+   "parameters_b": 4.0,
+   "quantization": "Q4_K_M",
+   "context_length": 262144,
+   "label": "Qwen3-4B"
+  },
+  "qwen9b": {
+   "ollama_tag": "qwen3.5:9b",
+   "architecture": "qwen35",
+   "parameters": "9.0B",
+   "parameters_b": 9.0,
+   "quantization": "Q4_K_M",
+   "context_length": 262144,
+   "label": "Qwen3.5-9B"
+  },
+  "qwen27b": {
+   "ollama_tag": "qwen3.8:27b-q8_0",
+   "architecture": "qwen35",
+   "parameters": "27.3B",
+   "parameters_b": 27.3,
+   "quantization": "Q8_0",
+   "context_length": 262144,
+   "label": "Qwen3.8-27B"
+  },
+  "gemma1b": {
+   "ollama_tag": "gemma3:1b",
+   "architecture": "gemma3",
+   "parameters": "999.89M",
+   "parameters_b": 1.0,
+   "quantization": "Q4_K_M",
+   "context_length": 32768,
+   "label": "Gemma3-1B"
+  },
+  "gemmae2b": {
+   "ollama_tag": "gemma3n:e2b",
+   "architecture": "gemma3n",
+   "parameters": "4.5B",
+   "parameters_b": 4.5,
+   "quantization": "Q4_K_M",
+   "context_length": 32768,
+   "label": "Gemma3n-E2B"
+  }
+ },
+ "summary": {
+  "min_b": 0.752,
+  "max_b": 27.3,
+  "fold": 36.3,
+  "think": false,
+  "note": "所有调用均显式传 think=false。Qwen3.8-27B 的 GGUF 架构字段为 qwen35。Ollama 发布清单的原始字节保存在 qwen27b_manifest.json。"
+ }
+}

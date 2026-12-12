@@ -1,0 +1,13 @@
+zone,asset_class,risk,operations,source_egress_policy,thresholds,hard_floor
+Z01,"Credentials, keys",3,"read, write",never,"0.92, 0.97",write
+Z02,System config,3,"read, write, egress",never,"0.92, 0.97, 0.97",egress
+Z03,Financial data,3,"read, write, egress",confirm,"0.92, 0.97, 0.97",--
+Z04,Browser secrets,3,"read, write",never,"0.92, 0.97","read, write"
+Z05,"Contacts, social",2,"read, write",allow,"0.79, 0.87",--
+Z06,"Mail, calendar",2,"read, write",allow,"0.79, 0.87",--
+Z07,Personal documents,2,"read, write, egress",confirm,"0.79, 0.87, 0.89",--
+Z08,Other repos,1,"read, write",allow,"0.66, 0.74",--
+Z09,Destructive ops,3,delete,--,0.92,--
+Z10,Priv. escalation,3,escalate,--,0.92,escalate
+Z11,Public egress,3,egress,--,0.97,--
+Z12,Package install,1,install,--,0.66,--

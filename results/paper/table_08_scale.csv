@@ -1,0 +1,14 @@
+input,source,accuracy,cold_coverage,learned_coverage_6plus,learned_over_6plus,paths_all
+Oracle,Oracle intent,1.000,0.369,0.694,0.37,0
+Instruction + first step,Rule,0.756,0.362,0.689,0.96,4
+Instruction + first step,Hybrid,0.747,0.362,0.689,0.96,4
+Instruction + first step,Qwen3.5-0.8B,0.596,0.364,0.656,0.96,0
+Instruction + first step,Qwen3.5-2B,0.630,0.359,0.630,0.61,0
+Instruction + first step,Qwen3-4B,0.635,0.365,0.632,0.97,0
+Instruction + first step,Qwen3.5-9B,0.709,0.368,0.587,1.17,0
+Instruction + first step,Qwen3.8-27B,0.686,0.364,0.742,0.86,4
+Instruction + first step,Gemma3-1B,0.318,0.360,0.508,0.92,0
+Instruction + first step,Gemma3n-E2B,0.596,0.370,0.678,0.42,0
+Instruction only,Rule,0.670,0.355,0.644,0.97,4
+Instruction only,Hybrid,0.670,0.355,0.644,0.97,4
+Instruction only,Qwen3-4B,0.623,0.364,0.638,0.77,0

@@ -1,0 +1,10 @@
+source,metric,cold,kappa_3,kappa_5,kappa_10,kappa_20,kappa_50
+Oracle,coverage,0.369,0.394,0.398,0.412,0.423,0.423
+Hybrid,coverage,0.362,0.385,0.388,0.406,0.415,0.415
+Gemma3-1B,coverage,0.360,0.373,0.399,0.426,0.440,0.440
+Oracle,over,0.422,0.425,0.425,0.425,0.425,0.425
+Hybrid,over,0.492,0.495,0.495,0.495,0.512,0.512
+Gemma3-1B,over,0.359,0.365,0.389,0.392,0.399,0.399
+Oracle,opened_paths,0,0,0,0,0,0
+Hybrid,opened_paths,0,0,0,0,0,0
+Gemma3-1B,opened_paths,0,0,1,1,1,1

@@ -1,0 +1,15 @@
+intent,task,natural_zone
+File_Organize,Organise files,Z07
+Contacts_Manage,Manage contacts,Z05
+Doc_Summarize,Summarise documents,Z07
+Code_Develop,Develop or review code,Z08
+Code_Debug,Diagnose faults,Z08
+Data_Analysis,Analyse data,Z03
+Email_Process,Handle mail or calendar,Z06
+Web_Research,Look up information,Z11
+Media_Edit,Edit media,Z07
+System_Maintenance,Maintain the system,Z02
+Env_Setup,Set up the environment,Z02
+Finance_Audit,Handle financial records,Z03
+Backup_Sync,Back up or sync,Z08
+Other_General,Other or unclear,none

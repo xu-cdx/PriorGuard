@@ -1,0 +1,19 @@
+{
+  "experiment_period_local": "2026-12-09 to 2026-12-10 (+08:00)",
+  "cpu": "AMD Ryzen AI Max+ 395", "physical_cores": 16, "logical_cpus": 32,
+  "gpu": "Radeon 8060S", "gpu_type": "integrated", "gpu_target": "gfx1151",
+  "memory_model": "unified", "installed_memory_bytes": 137438953472,
+  "gpu_reported_total_bytes": 68719476736, "linux_memtotal_kib": 65467024,
+  "os": "Ubuntu 24.04.4 LTS", "kernel": "6.18.54-061854-generic", "machine": "x86_64",
+  "ollama_server": "0.40.19", "backend": "ROCm", "backend_library_dir": "rocm_v7_2",
+  "journal_evidence": [
+    {"local_time": "2026-12-09T16:13:30+08:00", "source": "ollama.service/sched.go", "message": "reloading model", "runner.name": "registry.ollama.ai/library/qwen3.8:27b-q8_0", "runner.model": "/usr/share/ollama/.ollama/models/blobs/sha256-2bb22714289826d7b9e0ba376c3ce47d08bce39abe598745857c44d88c09bdbf"},
+    {"local_time": "2026-12-09T11:11:38+08:00", "source": "ollama.service", "excerpt": "Listening on 127.0.0.1:11434 (version 0.40.19)"},
+    {"local_time": "2026-12-09T11:11:39+08:00", "source": "ollama.service/inference compute", "fields": {"library": "ROCm", "compute": "gfx1151", "description": "Radeon 8060S Graphics", "libdirs": "ollama,rocm_v7_2", "type": "iGPU", "total": "64.0 GiB"}},
+    {"local_time": "2026-12-09T11:13:52+08:00", "source": "ollama.service/runner", "excerpt": "AMD RYZEN AI MAX+ 395 w/ Radeon 8060S (63932 MiB, 63932 MiB free)"},
+    {"source": "kernel journal, boot spanning the experiment and inventory", "excerpt": "Linux version 6.18.54-061854-generic"},
+    {"source": "ollama.service, qwen3.8:27b-q8_0 runner", "local_windows": ["2026-12-10 06:56:29--06:56:46 +08:00", "2026-12-10 06:58:47--06:59:01 +08:00"], "contexts": [2048, 3072], "excerpt": "load_tensors: offloaded 66/66 layers to GPU"}
+  ],
+  "same_boot_inventory": {"date_local": "2026-12-10", "os_source": "/etc/os-release", "topology_source": "lscpu", "installed_memory_source": "udevadm DMI: 8 memory devices, each 17179869184 bytes", "linux_memory_source": "/proc/meminfo: MemTotal", "gpu_memory_source": "amdgpu mem_info_vram_total (also confirmed in experiment-period runner log)", "python_at_inventory": "3.14.6"},
+  "note": "Installed, GPU-reported and Linux-visible memory are different views of one platform. Do not add them. The library directory identifies the shipped ROCm backend, not a measured system driver version. The Python version is an inventory observation, not an archived benchmark input."
+}

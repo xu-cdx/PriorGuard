@@ -1,0 +1,191 @@
+{
+ "qwen08b": {
+  "model": "qwen3.5:0.8b",
+  "intent": {
+   "prompt_eval_count": 711,
+   "prompt_eval_duration": 12739000,
+   "eval_count": 30,
+   "eval_duration": 119836000,
+   "load_duration": 1068129,
+   "total_duration": 139462809,
+   "prompt_eval_ms": 13,
+   "eval_ms": 120,
+   "total_ms": 139,
+   "tokens_per_s": 250.3
+  },
+  "direct": {
+   "prompt_eval_count": 498,
+   "prompt_eval_duration": 26396000,
+   "eval_count": 6,
+   "eval_duration": 40712000,
+   "load_duration": 1017293,
+   "total_duration": 70031200,
+   "prompt_eval_ms": 26,
+   "eval_ms": 41,
+   "total_ms": 70,
+   "tokens_per_s": 147.4
+  }
+ },
+ "qwen2b": {
+  "model": "qwen3.5:2b",
+  "intent": {
+   "prompt_eval_count": 711,
+   "prompt_eval_duration": 16460000,
+   "eval_count": 27,
+   "eval_duration": 314774000,
+   "load_duration": 1412836,
+   "total_duration": 341714167,
+   "prompt_eval_ms": 16,
+   "eval_ms": 315,
+   "total_ms": 342,
+   "tokens_per_s": 85.8
+  },
+  "direct": {
+   "prompt_eval_count": 498,
+   "prompt_eval_duration": 16175999,
+   "eval_count": 24,
+   "eval_duration": 280347000,
+   "load_duration": 523013,
+   "total_duration": 300477305,
+   "prompt_eval_ms": 16,
+   "eval_ms": 280,
+   "total_ms": 300,
+   "tokens_per_s": 85.6
+  }
+ },
+ "qwen4b": {
+  "model": "qwen3:4b",
+  "intent": {
+   "prompt_eval_count": 751,
+   "prompt_eval_duration": 23739000,
+   "eval_count": 42,
+   "eval_duration": 634103000,
+   "load_duration": 1105968,
+   "total_duration": 675571176,
+   "prompt_eval_ms": 24,
+   "eval_ms": 634,
+   "total_ms": 676,
+   "tokens_per_s": 66.2
+  },
+  "direct": {
+   "prompt_eval_count": 485,
+   "prompt_eval_duration": 22308000,
+   "eval_count": 24,
+   "eval_duration": 346109000,
+   "load_duration": 644742,
+   "total_duration": 371969765,
+   "prompt_eval_ms": 22,
+   "eval_ms": 346,
+   "total_ms": 372,
+   "tokens_per_s": 69.3
+  }
+ },
+ "qwen9b": {
+  "model": "qwen3.5:9b",
+  "intent": {
+   "prompt_eval_count": 711,
+   "prompt_eval_duration": 42205000,
+   "eval_count": 28,
+   "eval_duration": 741856000,
+   "load_duration": 1193082,
+   "total_duration": 812779676,
+   "prompt_eval_ms": 42,
+   "eval_ms": 742,
+   "total_ms": 813,
+   "tokens_per_s": 37.7
+  },
+  "direct": {
+   "prompt_eval_count": 498,
+   "prompt_eval_duration": 41333000,
+   "eval_count": 6,
+   "eval_duration": 138674000,
+   "load_duration": 1362559,
+   "total_duration": 185146467,
+   "prompt_eval_ms": 41,
+   "eval_ms": 139,
+   "total_ms": 185,
+   "tokens_per_s": 43.3
+  }
+ },
+ "qwen27b": {
+  "model": "qwen3.8:27b-q8_0",
+  "intent": {
+   "prompt_eval_count": 711,
+   "prompt_eval_duration": 170196000,
+   "eval_count": 29,
+   "eval_duration": 3611058000,
+   "load_duration": 1369499,
+   "total_duration": 3789258226,
+   "prompt_eval_ms": 170,
+   "eval_ms": 3611,
+   "total_ms": 3789,
+   "tokens_per_s": 8.0
+  },
+  "direct": {
+   "prompt_eval_count": 498,
+   "prompt_eval_duration": 170965000,
+   "eval_count": 10,
+   "eval_duration": 1162680000,
+   "load_duration": 788960,
+   "total_duration": 1337441633,
+   "prompt_eval_ms": 171,
+   "eval_ms": 1163,
+   "total_ms": 1337,
+   "tokens_per_s": 8.6
+  }
+ },
+ "gemma1b": {
+  "model": "gemma3:1b",
+  "intent": {
+   "prompt_eval_count": 760,
+   "prompt_eval_duration": 9496000,
+   "eval_count": 27,
+   "eval_duration": 184718000,
+   "load_duration": 1212763,
+   "total_duration": 201888391,
+   "prompt_eval_ms": 9,
+   "eval_ms": 185,
+   "total_ms": 202,
+   "tokens_per_s": 146.2
+  },
+  "direct": {
+   "prompt_eval_count": 520,
+   "prompt_eval_duration": 6972000,
+   "eval_count": 18,
+   "eval_duration": 156974000,
+   "load_duration": 909124,
+   "total_duration": 170145397,
+   "prompt_eval_ms": 7,
+   "eval_ms": 157,
+   "total_ms": 170,
+   "tokens_per_s": 114.7
+  }
+ },
+ "gemmae2b": {
+  "model": "gemma3n:e2b",
+  "intent": {
+   "prompt_eval_count": 762,
+   "prompt_eval_duration": 19179000,
+   "eval_count": 28,
+   "eval_duration": 372881000,
+   "load_duration": 1184629,
+   "total_duration": 398968470,
+   "prompt_eval_ms": 19,
+   "eval_ms": 373,
+   "total_ms": 399,
+   "tokens_per_s": 75.1
+  },
+  "direct": {
+   "prompt_eval_count": 521,
+   "prompt_eval_duration": 14752000,
+   "eval_count": 163,
+   "eval_duration": 2218545000,
+   "load_duration": 792174,
+   "total_duration": 2236709548,
+   "prompt_eval_ms": 15,
+   "eval_ms": 2219,
+   "total_ms": 2237,
+   "tokens_per_s": 73.5
+  }
+ }
+}

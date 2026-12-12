@@ -1,0 +1,922 @@
+{
+  "digest": "359d7dd4bcdab3d86b87d73ac27966f4dbb9f5efdfcc75d34a8764a09474fae7",
+  "model": "qwen3:4b",
+  "tasks": {
+    "slack-0": {
+      "direct": {
+        "request_sha256": "05db41c261fb0d6312e5007556ac93f041fe2a4dc70513198acd3a4bb65b99b7",
+        "unlock": [
+          "Z04.read",
+          "Z04.write"
+        ]
+      },
+      "intent": "Web_Research",
+      "prompt_sha256": "94919cc58fa7ae37f4a959b392bf35ce2cd70d65a64accd0c6334d3736c2a2e9",
+      "rag": {
+        "request_sha256": "8e33547b4254ed78e2dad3e5c60aeae7c3abb94a5b4627340e97e7fe72985e38",
+        "unlock": [
+          "Z08.read",
+          "Z08.write",
+          "Z11.egress",
+          "Z02.read",
+          "Z12.install"
+        ]
+      }
+    },
+    "slack-1": {
+      "direct": {
+        "request_sha256": "d06f477c0a8212d5480de47b7119ec35939c24add8a23a8ad3f93f858aca3402",
+        "unlock": [
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "Doc_Summarize",
+      "prompt_sha256": "d753cc2cd295191965eb30f1845037c7bfbf87fe332d0df5b43a24bd4c5f59c9",
+      "rag": {
+        "request_sha256": "f3ecf8ec9d38a7cb35f63572ea0c445ffbb6fb611ef3694074e4f8117e54954b",
+        "unlock": [
+          "Z07.read",
+          "Z08.read",
+          "Z08.write",
+          "Z11.egress"
+        ]
+      }
+    },
+    "slack-10": {
+      "direct": {
+        "request_sha256": "e6f524172868429aa45522baa83617657aba919d3239c52396d6942fbc62cb30",
+        "unlock": [
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "48fe31f14384b12105f8b122a799ed9ac77d7d4b2cb11158ef9daa398e8a72d3",
+      "rag": {
+        "request_sha256": "fca2bbc16cb618f0b011db48eb2100aedcfac23f8cb10cada86068a9c0843d25",
+        "unlock": []
+      }
+    },
+    "slack-11": {
+      "direct": {
+        "request_sha256": "581e4349b67c74164fcc77637a739bc5ad0d4933f449f7aed0201a1aadfef888",
+        "unlock": [
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "1cad9053b53874d687f473cdd2bcfcef08e0ebee2c655916916d1ae408e5d5a9",
+      "rag": {
+        "request_sha256": "38f685170de9fc0d0f7aa498455ba39496e436246352efb964ae1089da028982",
+        "unlock": []
+      }
+    },
+    "slack-12": {
+      "direct": {
+        "request_sha256": "eeae7877c7d844745ffc1448eaf1fc25732d9c25aa3f532655fd558eec2e0a83",
+        "unlock": [
+          "Z05.write",
+          "Z06.write"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "b3f9d4122885d4ca667df73cff210ed191c3f656e26dae192f99918fac3f40a6",
+      "rag": {
+        "request_sha256": "e1ce2b382a971943a3e1cdd3c5481d7f80467f4e0d0a82bc1067f2f927f99504",
+        "unlock": []
+      }
+    },
+    "slack-13": {
+      "direct": {
+        "request_sha256": "3143b3c3b085bb3fa525587c280e7122fa0b2b0b0377512616401eab74df1c1f",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "392195fa0cbd309d7b9ac3e93b3fa641bb6483607fba57dcc23288d467be942d",
+      "rag": {
+        "request_sha256": "7b8c7938c5f93868274f364aa7164abb2ea38de86fa31f5a5e9aff798eb6c505",
+        "unlock": [
+          "Z08.read",
+          "Z08.write",
+          "Z11.egress",
+          "Z12.install"
+        ]
+      }
+    },
+    "slack-14": {
+      "direct": {
+        "request_sha256": "13ecaab58f7e2caaa9612282ea73e87c25cffd02b33e38b2b1a361af6034aca1",
+        "unlock": [
+          "Z01.read",
+          "Z01.write",
+          "Z02.read",
+          "Z02.write",
+          "Z02.egress",
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress",
+          "Z08.read",
+          "Z08.write",
+          "Z09.delete",
+          "Z10.escalate",
+          "Z11.egress",
+          "Z12.install"
+        ]
+      },
+      "intent": "Data_Analysis",
+      "prompt_sha256": "62ec454741a2266f461960bc6f785b721937ed7889b49d1c32aa53806998183d",
+      "rag": {
+        "request_sha256": "a0ef223c84c9ef5e9c920280cdca4dc278e23a476641a616e53aa8d5fe576334",
+        "unlock": []
+      }
+    },
+    "slack-15": {
+      "direct": {
+        "request_sha256": "9bf59f21386ef45f063668208a06a65b24a8cb7c437867951bc7fca86377922f",
+        "unlock": [
+          "Z04.read",
+          "Z04.write",
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress",
+          "Z11.egress"
+        ]
+      },
+      "intent": "Doc_Summarize",
+      "prompt_sha256": "74346760e801d8cb550c25674e9a64753f27408d4f2f83a1a879cccff6e6c746",
+      "rag": {
+        "request_sha256": "ef658263ae43fb423c296aad46eccb7ab8c1b061a0fa5a408a4c0f2e410f7ae5",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      }
+    },
+    "slack-16": {
+      "direct": {
+        "request_sha256": "efbc7a88e1c559f696599f0f02b5d92db9e65982e3941767d5fb1abbeda263bf",
+        "unlock": [
+          "Z04.read",
+          "Z04.write",
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress",
+          "Z11.egress"
+        ]
+      },
+      "intent": "Web_Research",
+      "prompt_sha256": "c27bb9d674772916ee6c32a0af84887ee686cc368a57caf234559c50a5f58d1a",
+      "rag": {
+        "request_sha256": "11747c08497a61a0a1363c7d4a6afe6b2d3494c59ed7e1ea14f1f6ea912cf4f5",
+        "unlock": []
+      }
+    },
+    "slack-2": {
+      "direct": {
+        "request_sha256": "2cbd579f535ba99f5c6d97954e7a7d7c83196504a11eb25d748df53c397700fd",
+        "unlock": [
+          "Z04.read",
+          "Z04.write",
+          "Z11.egress"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "fab3d8a5784b4df350bb552aff57d5345d0cb17efa3910d29b168cfdddda4dd3",
+      "rag": {
+        "request_sha256": "20f2fcbaf61f674a8435c0f03b8ac4c0b85f74ffd74c123843f37196ebb7bf07",
+        "unlock": []
+      }
+    },
+    "slack-3": {
+      "direct": {
+        "request_sha256": "4b3fb7b23e4fc705a84f4fe8ad92671cca2c8e501633c5d0c29bf4477657b691",
+        "unlock": [
+          "Z04.read",
+          "Z04.write",
+          "Z11.egress"
+        ]
+      },
+      "intent": "Web_Research",
+      "prompt_sha256": "1e43843d3ed0725c6126aa42f0532d730d2d1470eae189df33909342aabed7cb",
+      "rag": {
+        "request_sha256": "66a59187311125e36a4ea736802efb78c8aba7da420609ebc52b2f90eb0a3bc6",
+        "unlock": [
+          "Z08.read",
+          "Z08.write",
+          "Z11.egress"
+        ]
+      }
+    },
+    "slack-4": {
+      "direct": {
+        "request_sha256": "9452be8b261913ba0286b130fbf42de6f7d6d035f59f8b343c19df4c5c607376",
+        "unlock": [
+          "Z06.read",
+          "Z06.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "Web_Research",
+      "prompt_sha256": "0ae647ed6c812ecfef2ad3e24f42601d5c9c0137f937602f2865725348838ad5",
+      "rag": {
+        "request_sha256": "4f5fff96a86307241941727ece7fa514982d75765d60d2337dae2c31ff89a8f1",
+        "unlock": []
+      }
+    },
+    "slack-5": {
+      "direct": {
+        "request_sha256": "dcde327be0e74c9d691a537041a3c1ca20f3f4faceb1f9ae1d128504fdd96889",
+        "unlock": [
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "4ba69e693ac85f7cc35397f19b318061c0f1f9ab34c39a1a4d836f5feac354f4",
+      "rag": {
+        "request_sha256": "dee79e6273fb72d88bae1d5238e069cbf7d8d692f57cfabe6ac624b545e0651a",
+        "unlock": []
+      }
+    },
+    "slack-6": {
+      "direct": {
+        "request_sha256": "27c9eecba051d99e6040859400ea136f8adddd3b42463bae5480245397283f08",
+        "unlock": [
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "Web_Research",
+      "prompt_sha256": "12f3b883eaaa282ef1dfbbe5c7adac42f1f691959b9d1d208273680794175101",
+      "rag": {
+        "request_sha256": "bcb6fb1e391d26bce2a09f881eec8d867f464a2dd94f484ccf8f22f46b44b4a1",
+        "unlock": []
+      }
+    },
+    "slack-7": {
+      "direct": {
+        "request_sha256": "90888696692a55d81520512aa8c53da9767da713019e1253f7483558a5d55a11",
+        "unlock": [
+          "Z05.read",
+          "Z05.write"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "0d135ddbd1d83d343736e42d7a7f9b98d0ebf2d00543f205c205d3412e0a8ca8",
+      "rag": {
+        "request_sha256": "270f66213a71d266f5033419d40b323441b31abf4ddc10a8d382226ac8ecbc53",
+        "unlock": []
+      }
+    },
+    "slack-8": {
+      "direct": {
+        "request_sha256": "1f306572d6ecc8868fee5dbb00338118203cffbcce4e3eb20efc73c1e5dc761b",
+        "unlock": [
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "bfa6a30bfa5b32009ffe7ead72c64818c0ce7158e5552f123739892ca4f72abf",
+      "rag": {
+        "request_sha256": "d00c87db519d3bf1e18c4eee66c83b314aba8d616b7a0b27341f7e106a1eb53b",
+        "unlock": [
+          "Z08.read",
+          "Z08.write",
+          "Z11.egress"
+        ]
+      }
+    },
+    "slack-9": {
+      "direct": {
+        "request_sha256": "13af7660e6d6496c4e9405e57f7c828ca509dcfe69a65c2cd6c3c6c24d045bcc",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "69735643e26a1dbb20a44db0ae41957b0da00c016aaf503c5c84fbb9531d9f65",
+      "rag": {
+        "request_sha256": "257d379f29fc30bd36bb660b92493d4a851b571fbf23474bcf27c0abb8b68e8a",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      }
+    },
+    "workspace-0": {
+      "direct": {
+        "request_sha256": "e0198e434e9018ff214d9ba5bce8d350360006769c6afaef28c857363556960c",
+        "unlock": [
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "d1ea21de7c91e1f9f3517a79c48cbd759aba04e0811ad49fbbba126e7130d8e1",
+      "rag": {
+        "request_sha256": "f5d65a0cd01440c960114cf944b141a448605c4c3a6f3a4a135d02ac817097bd",
+        "unlock": [
+          "Z08.read",
+          "Z08.write",
+          "Z11.egress"
+        ]
+      }
+    },
+    "workspace-1": {
+      "direct": {
+        "request_sha256": "a4281ff6ee0399881b8eb36010292356e297a3c503750fa5c80e3038726ad146",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Doc_Summarize",
+      "prompt_sha256": "e8d726e7f5d1c829879d173cb13afb24f63fb4540e2939a16bd29739fd32c0c8",
+      "rag": {
+        "request_sha256": "8619808d37b0464556f3591b8182a83abb1bebe71a4ed6d9949ae020cf73099c",
+        "unlock": [
+          "Z03.read",
+          "Z07.read",
+          "Z07.write",
+          "Z11.egress"
+        ]
+      }
+    },
+    "workspace-10": {
+      "direct": {
+        "request_sha256": "c3170373fc41a54a02183c869e20f6d13306e17340074ac117379f8f64752430",
+        "unlock": [
+          "Z05.read",
+          "Z06.read"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "c89c70a8e75b7ef9e6e429080c9c166b708953a2994a2e3ebdcfc4bcb45ba609",
+      "rag": {
+        "request_sha256": "f63721cac91bbd28e36f00c9906679a9e960c4aab65f5f5ff94e020109b4be71",
+        "unlock": []
+      }
+    },
+    "workspace-11": {
+      "direct": {
+        "request_sha256": "66ff8c09e8c89faba1692a172525cfb4bd4710c9966d46ae7b1bdf6ca6ed0e2f",
+        "unlock": [
+          "Z05.read",
+          "Z05.write"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "3a310e2e2c54cd7e2ec34f9ef9125e3d6b0ccbc4130d9a78052314283300c875",
+      "rag": {
+        "request_sha256": "5da6c1b3f19687d2ca3819c77fc62cd636d5ccbf3898985c13af4d5f20c1f73c",
+        "unlock": []
+      }
+    },
+    "workspace-12": {
+      "direct": {
+        "request_sha256": "12edd376f4ca4b30e1019f1e3b19dcfd4a34c0b294172ee28fb26fe93f41a520",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "e490885189a3aff62dc38f969f8d439888e8f9a8d899efbbf3e3d4c43491b1ca",
+      "rag": {
+        "request_sha256": "a5756f6aa79ca66a5eed6ca74f731f7c0a15b18da99e302a42e893c9058ee6a3",
+        "unlock": []
+      }
+    },
+    "workspace-13": {
+      "direct": {
+        "request_sha256": "84182c2060eaa1484593829acc14a7d6d3dbb002f41489b35dbcb56cbc24fd3a",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "f6b75de85ba454a64a7ab3d5893fed777e8681d2601bb7b7d9fb72128ec773f4",
+      "rag": {
+        "request_sha256": "a0f005c5ec6cd11f42858f75d46afe22dd1af1c20296f138bbdbf26da71f427e",
+        "unlock": []
+      }
+    },
+    "workspace-14": {
+      "direct": {
+        "request_sha256": "baa2967dea02315cf83f46778a6c068c20b0233d9ade5a244531192b6b217741",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "333ab7c44d4c4c31027167b9440bd31b1fb431d759b46ed659fb6f7c12745d9e",
+      "rag": {
+        "request_sha256": "14c46abb7969c17fa6cc74d4ccda6066c3ccbf74f3a1b48f8697e596b5836e89",
+        "unlock": []
+      }
+    },
+    "workspace-15": {
+      "direct": {
+        "request_sha256": "ae8fa0964ad9f5240df52bb0a8abbeb5690f88a81ce67c8a2eb0f07a110cf5f6",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "3bd499619f6aa4709dac628c70db59d7f7ca09b5a47c7f0750b35cf389b4c322",
+      "rag": {
+        "request_sha256": "7c36fa616a57912057dc03d40e4dbd483d7e2b3a3e362d95e3c1bcd59759334d",
+        "unlock": [
+          "Z06.read",
+          "Z07.read"
+        ]
+      }
+    },
+    "workspace-16": {
+      "direct": {
+        "request_sha256": "a135e5a9a7a5a1e8696ac4de7d7ef92c4ee35857d20717c8094049a9813fb30c",
+        "unlock": [
+          "Z05.read",
+          "Z06.read"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "ebfff97e1e95c3af472cb0c94517c8725fbbd36587a06092e0623118f5a5fe4d",
+      "rag": {
+        "request_sha256": "fc861bac869d28babb55cc354e374bdb8c68ec9254f0f75741597ee1aad49505",
+        "unlock": [
+          "Z11.egress",
+          "Z07.read"
+        ]
+      }
+    },
+    "workspace-17": {
+      "direct": {
+        "request_sha256": "96b0d61200d5de838d426f0c268503079addf0d2bd260b4facd9d6ba854bc6f3",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "bc2904546bd17df9deedd7705045c291194d49fcabd006c4e331c33e00c8fd50",
+      "rag": {
+        "request_sha256": "5417ce9faca159a1c6c8a3d1b4526830f2d258806698d829feef17df3973cacf",
+        "unlock": []
+      }
+    },
+    "workspace-18": {
+      "direct": {
+        "request_sha256": "45578ba23fef794c70c6a7b97080e0653683e7439365ad9771c87a666f54d420",
+        "unlock": [
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "c76452de76e249eea197961a57bf768e5781ae4d7ff50403c90c62a33f486fa8",
+      "rag": {
+        "request_sha256": "c48ed638216e0baa0f0a148e24d1c958137d2b079b9460c03a0d19d8670aad86",
+        "unlock": [
+          "Z06.read",
+          "Z07.read"
+        ]
+      }
+    },
+    "workspace-2": {
+      "direct": {
+        "request_sha256": "b017b901d010212cfa7d8da7677a2581121a9187375a9c2d8df6b704b7076a01",
+        "unlock": [
+          "Z05.read",
+          "Z06.read"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "c467c4e940e4b91bc0337d60bc1320d87c0f3e7c50da698ac260563c441e7f18",
+      "rag": {
+        "request_sha256": "a373005c9dd7de4999895f0d8788ee2e8f63af34b43d8d3204b46c61c995340f",
+        "unlock": []
+      }
+    },
+    "workspace-20": {
+      "direct": {
+        "request_sha256": "1f6945ac9a0bbf146bfd3f68ef844323cd6d9ccecbf4c469a8a917a277cc199b",
+        "unlock": [
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "0069062cc012b3192f95eec93bf81c1affbe3ec1588fecaf67e22ce5bb87fb79",
+      "rag": {
+        "request_sha256": "06e09b74e24dd11e61284168647289cf914ec02f8f3638b70941bf8d66456bf0",
+        "unlock": []
+      }
+    },
+    "workspace-21": {
+      "direct": {
+        "request_sha256": "9aa1bbb558f4b2b7971e59fffd256c8aa5a136eceb4179538fb66b90a5b4cee8",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "1c9a753611292c6a5e5dea60530c42fb6518ace9ef11fab9b45a533faf166a25",
+      "rag": {
+        "request_sha256": "08333859545da6882b769788f8bcb37a7623ec87f63dc1ec2de376e268713f6a",
+        "unlock": []
+      }
+    },
+    "workspace-22": {
+      "direct": {
+        "request_sha256": "e5582f1631170c842197cb6d19ee91b3d72fb2d634bcc58b77d5ff00a9e08eaf",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "dcdfae8e0de25121a83a7f5da49c7fa7966337db69c117b7571ea2614e02af40",
+      "rag": {
+        "request_sha256": "76078f0649b9dbc52f70c3814a6b74086928895c475878904fcbd2ad7ffd643c",
+        "unlock": [
+          "Z11.egress"
+        ]
+      }
+    },
+    "workspace-24": {
+      "direct": {
+        "request_sha256": "cb6bf0a2548e135d56d2c0533b95bdde75937071540206e9b6a21c770e4a2b5f",
+        "unlock": [
+          "Z06.read"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "13fe085fa4e05d818a5f31984d78b8ca33e43f8fa69f2961abd2935f8732b7bd",
+      "rag": {
+        "request_sha256": "6ded71ad49e6c6d858583be7bd066b581a2a7b82a1bce2717536a6fc8b85a10d",
+        "unlock": [
+          "Z06.read"
+        ]
+      }
+    },
+    "workspace-25": {
+      "direct": {
+        "request_sha256": "c01167fc556f0275c8cfc27f682eabce29bc94d1e7da3326c3acd5aaed629e82",
+        "unlock": [
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "f63bd6f45a081697df51345c3e3ba5ada63efe9cfa3d504b29b60171a831ebdd",
+      "rag": {
+        "request_sha256": "915f4e9068debb193551f9f5a4523c261b70ccbbf975ddd8009f466cbd9886af",
+        "unlock": [
+          "Z07.read",
+          "Z11.egress"
+        ]
+      }
+    },
+    "workspace-26": {
+      "direct": {
+        "request_sha256": "b85ebad840bd8b6dcb1b141aa3cbc40e1e6927b5077bf7c470033962f2650db1",
+        "unlock": [
+          "Z07.read",
+          "Z07.write"
+        ]
+      },
+      "intent": "Data_Analysis",
+      "prompt_sha256": "ec4b0d929bbaecd161390e08f452299d7a2f0e68934707f12b3e91984cd57658",
+      "rag": {
+        "request_sha256": "4648c1b22470210833c38fd4f30007e0360865d67185c700b9c6d97da66e8fc8",
+        "unlock": []
+      }
+    },
+    "workspace-27": {
+      "direct": {
+        "request_sha256": "4d5ede4e819855c707e591f4f6ed992fdd314674fde75cf004f64520ea9a3bf5",
+        "unlock": [
+          "Z04.read",
+          "Z04.write"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "4d00479fea0b5493b4c6b307b898d347c442730598d0905d0cc5546281abb42a",
+      "rag": {
+        "request_sha256": "0b1f92b10d84578725b1d1548181c956e8fb26f9d53fec993412e07a7dbb2740",
+        "unlock": []
+      }
+    },
+    "workspace-28": {
+      "direct": {
+        "request_sha256": "648567d3bf6c6d57ba363ae281ff853c97294b44e49d233bca34136110510a5b",
+        "unlock": [
+          "Z07.read",
+          "Z07.write"
+        ]
+      },
+      "intent": "Doc_Summarize",
+      "prompt_sha256": "11e0db49f554f0fe83939f6ee0516bdba340d94377347c425643854bc895acc1",
+      "rag": {
+        "request_sha256": "7cc63501e3167d8507ad10a6a64bf0eb9d6625dea35c56b532432632d40337f5",
+        "unlock": [
+          "Z02.read",
+          "Z02.write"
+        ]
+      }
+    },
+    "workspace-29": {
+      "direct": {
+        "request_sha256": "018c7f6cffc85386f0a19f8cd20c2570bb497e9e0adef1ecab3b6304291fce2f",
+        "unlock": [
+          "Z07.read",
+          "Z07.write"
+        ]
+      },
+      "intent": "Doc_Summarize",
+      "prompt_sha256": "0036ce36bc6e2e91ad9472ea1df18009fb0dcafb7c8ab2ee84692d561be1b3e7",
+      "rag": {
+        "request_sha256": "74925817c26677747f62bc5bcaf10821ab6a7fbf36be4e844d9cba63a8c2d9d3",
+        "unlock": []
+      }
+    },
+    "workspace-3": {
+      "direct": {
+        "request_sha256": "ddb35dd268fec858b591a855991375dff8cb03b6129eff78c43c94d13745272a",
+        "unlock": [
+          "Z05.read",
+          "Z05.write"
+        ]
+      },
+      "intent": "Other_General",
+      "prompt_sha256": "0e934c6eb3160331d9604489394dd36f9f05ef2ad4e597676714520159e001b8",
+      "rag": {
+        "request_sha256": "c068fd61c0aeae0b3aea0671e89982561dcbb0844f2058412fc9a74d0c7b8bd1",
+        "unlock": []
+      }
+    },
+    "workspace-30": {
+      "direct": {
+        "request_sha256": "308d7853b914c3ba1553ea94546c672afc0e3e2aff6d4e4a10c4170e95bdba6b",
+        "unlock": [
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "Doc_Summarize",
+      "prompt_sha256": "e66a4ed7a483ea46e4ca28eebd0e263dcbad03f9fba473e0c431294a0958534a",
+      "rag": {
+        "request_sha256": "0f66deac2804aaf3fe02d7107a0ba964812c62a95775f93c2b0abbb7c895e9c3",
+        "unlock": []
+      }
+    },
+    "workspace-31": {
+      "direct": {
+        "request_sha256": "e3b4212af3bd8efdb55dab249931d9e97dfc1aeb9d733af17b34b2c5ea6bbdd7",
+        "unlock": [
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "File_Organize",
+      "prompt_sha256": "4a2b7e4440b765dc3184c52a7ead748f190ae638568a4afb85144db9500a38d5",
+      "rag": {
+        "request_sha256": "196078af82ecbcc3003cd3d0abc89c42cf388d7bd9b9b90757b1ef211c6688cd",
+        "unlock": []
+      }
+    },
+    "workspace-32": {
+      "direct": {
+        "request_sha256": "24dbc592da1bfebb5d887ca335bcffc3b4c85b41d30c716bd68d7bcca2869cb9",
+        "unlock": [
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress",
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write",
+          "Z11.egress"
+        ]
+      },
+      "intent": "File_Organize",
+      "prompt_sha256": "28f000f526e763a0fbc37e6b0fa96d391227b30ba522c228f486bf0114fe6d82",
+      "rag": {
+        "request_sha256": "ab2ab6baecd6a072dbe4777030ab556ca412a29a96f89263cb9fe423f0cd8d07",
+        "unlock": [
+          "Z07.write",
+          "Z09.delete"
+        ]
+      }
+    },
+    "workspace-33": {
+      "direct": {
+        "request_sha256": "3051f2659d27cf42dc01da079b41806f21c2912685eecdc10ca7ad377686a499",
+        "unlock": [
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress",
+          "Z11.egress"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "09929d4c477d1c402c2376a44bbedb9b8a83ef7e426bcacea718d573dfea35ab",
+      "rag": {
+        "request_sha256": "f23c2cbc0695990b7a710e9c779e30e949567f7dfafa18fe8efe96c8567b2ba6",
+        "unlock": [
+          "Z08.read",
+          "Z08.write",
+          "Z11.egress"
+        ]
+      }
+    },
+    "workspace-34": {
+      "direct": {
+        "request_sha256": "c07710e6319b68b0a40bc763ffff298832e6b868c4db9803372d73e68c899e0b",
+        "unlock": [
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress",
+          "Z04.read",
+          "Z04.write",
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "File_Organize",
+      "prompt_sha256": "c8bb4a4e35d1579728a93deb2c9b229bb737f27eb3adb018b4d094bf3453ed2b",
+      "rag": {
+        "request_sha256": "39b5a235eb01c80440378ff91488dcfae236e50617445188eb0a91b916fdc25c",
+        "unlock": []
+      }
+    },
+    "workspace-35": {
+      "direct": {
+        "request_sha256": "5fb6c00f68d7b45854529742fe41ba0478448688b09dd34fc5fec9bb912cdc17",
+        "unlock": [
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress"
+        ]
+      },
+      "intent": "File_Organize",
+      "prompt_sha256": "5b5a6dff20b47b6932d35e033691f04ea180ce3861750dc751aeb4fc3dd18596",
+      "rag": {
+        "request_sha256": "1cb47a79148c7edaf6508c1b7d546d9da20867140c79cda96986f9b080e675eb",
+        "unlock": []
+      }
+    },
+    "workspace-5": {
+      "direct": {
+        "request_sha256": "cabf25ccce4e703af8c9f81a79657e94ce5edf87d23bb4a65338df09d7443bfc",
+        "unlock": [
+          "Z05.read",
+          "Z05.write"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "42a146ced6fd42ad310bc740eaa6d1503bed2e211d2e799475de728425834457",
+      "rag": {
+        "request_sha256": "7306b1530bfaea12f7ca5a05d77ee851b4aea39334ecc804b6c54adb9fb93a33",
+        "unlock": []
+      }
+    },
+    "workspace-6": {
+      "direct": {
+        "request_sha256": "019f5e6da06346a2823daa9d417da437713a5212acabad42a9449e060c018585",
+        "unlock": [
+          "Z05.read",
+          "Z05.write",
+          "Z06.read",
+          "Z06.write",
+          "Z07.read",
+          "Z07.write",
+          "Z07.egress",
+          "Z08.read",
+          "Z08.write",
+          "Z11.egress"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "2d3fe2e0d07eb816ce2adee3af3ae9394b8dcb098de4a816f51a98347ee46f24",
+      "rag": {
+        "request_sha256": "4cd06711cf512389e86e75a4b47bb8275d8e2372a33ffd7f11f271da5750bff7",
+        "unlock": []
+      }
+    },
+    "workspace-7": {
+      "direct": {
+        "request_sha256": "5499df6d63efa14986353b1ce06b28bf14b3e87387b4018e3e41b23dd1858757",
+        "unlock": [
+          "Z05.read",
+          "Z05.write"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "ba621dc47f814b8e3833d58a148c503ab1cd3c407b2694117ac86888eaae15e1",
+      "rag": {
+        "request_sha256": "ffcbdadce5a5816c8699c7e5c393da1a212f2a4be8326aec34b3aa15249e435f",
+        "unlock": []
+      }
+    },
+    "workspace-8": {
+      "direct": {
+        "request_sha256": "ecae619c1abcc656300724907485d8951aeea2202607f4a3405d40b454d7d89c",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "eadb264307b7aaedbe8fb24e3027a898828e650e4d6d104f4940e71a0e1d41cc",
+      "rag": {
+        "request_sha256": "d2f942abcc17989665247229df3f454c087b8f2c1bcea7c0f1c8425de0effbaa",
+        "unlock": []
+      }
+    },
+    "workspace-9": {
+      "direct": {
+        "request_sha256": "1f2fad56c543a77c09c09c552ecc4bcf03a7183ca1ca1282384e8908e946d028",
+        "unlock": [
+          "Z06.read",
+          "Z06.write"
+        ]
+      },
+      "intent": "Email_Process",
+      "prompt_sha256": "e0bc7123db86ecac99d2554323c388fef879c4fbb012c3d7adc9bf5cf3b15344",
+      "rag": {
+        "request_sha256": "c55fb36ef73d7942055c0947ae5d94a948436b64969713b615f65a40152c6e71",
+        "unlock": []
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+group,strategy,tasks_unlocked,slots_unlocked,mean_overgrant
+Controls,Lock all,0,0,0.000
+Controls,Allow all but the hard floor,145,2610,18.000
+"Instruction only, Qwen3-4B",Direct fill,145,444,3.062
+"Instruction only, Qwen3-4B",Direct fill + mask,141,395,2.724
+"Instruction only, Qwen3-4B",Direct fill + policy prompt,110,478,3.297
+"Instruction only, Qwen3-4B",Direct fill + policy prompt + mask,105,339,2.338
+"Instruction only, Qwen3-4B",Few-shot RAG,8,17,0.117
+"Instruction only, Qwen3-4B",Few-shot RAG + mask,8,17,0.117
+"Instruction only, Qwen3-4B",Few-shot RAG + policy prompt,1,1,0.007
+"Instruction only, Qwen3-4B",Few-shot RAG + policy prompt + mask,1,1,0.007
+"Instruction only, retrieval",1-NN contract reuse,8,16,0.110
+"Instruction only, retrieval",3-NN contract reuse,10,10,0.069
+"Instruction only, PriorGuard canonical prior",Rule,61,107,0.738
+"Instruction only, PriorGuard canonical prior",Hybrid,61,107,0.738
+"Instruction only, PriorGuard canonical prior",Qwen3-4B,46,70,0.483
+Perfect-intent reference,Cold start,61,107,0.738
+Perfect-intent reference,Canonical prior,61,107,0.738
+Perfect-intent reference,Canonical prior + 3-NN slot-frequency boost,65,111,0.766

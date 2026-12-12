@@ -1,0 +1,5 @@
+method,coverage,extra_slots,open_before,open_after,tightening_edits,mistakes
+PG,0.373,0.10,0.0,2.6,23.5,256.2
+Hybrid,0.272,0.13,0.0,2.6,29.7,256.2
+1-NN,0.734,1.65,9.4,6.3,374.4,208.9
+PG (tightening weight 2),0.389,0.11,0.0,2.6,25.1,256.2

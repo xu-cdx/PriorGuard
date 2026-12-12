@@ -1,0 +1,34 @@
+protocol,method,q,coverage,leakage
+Five-fold held-out tasks,1-NN,0.0,0.730,0.000
+Five-fold held-out tasks,1-NN,0.2,0.746,0.137
+Five-fold held-out tasks,1-NN,0.5,0.775,0.429
+Five-fold held-out tasks,3-NN,0.0,0.699,0.032
+Five-fold held-out tasks,3-NN,0.2,0.724,0.129
+Five-fold held-out tasks,3-NN,0.5,0.770,0.482
+Five-fold held-out tasks,5-NN,0.0,0.640,0.032
+Five-fold held-out tasks,5-NN,0.2,0.668,0.086
+Five-fold held-out tasks,5-NN,0.5,0.729,0.493
+Five-fold held-out tasks,Risk-gated 5-NN,0.0,0.594,0.000
+Five-fold held-out tasks,Risk-gated 5-NN,0.2,0.597,0.003
+Five-fold held-out tasks,Risk-gated 5-NN,0.5,0.613,0.045
+Five-fold held-out tasks,Canonical prior,0.0,0.394,0.000
+Five-fold held-out tasks,Canonical prior,0.2,0.394,0.000
+Five-fold held-out tasks,Canonical prior,0.5,0.394,0.000
+Five-fold held-out tasks,Trained PG (oracle),0.0,0.347,0.000
+Five-fold held-out tasks,Trained PG (oracle),0.2,0.361,0.000
+Five-fold held-out tasks,Trained PG (oracle),0.5,0.382,0.023
+Five-fold held-out tasks,Trained PG (Hybrid),0.0,0.190,0.000
+Five-fold held-out tasks,Trained PG (Hybrid),0.2,0.191,0.000
+Five-fold held-out tasks,Trained PG (Hybrid),0.5,0.215,0.013
+E2 stream (coverage at k >= 6),PG (oracle),0.0,0.694,0.000
+E2 stream (coverage at k >= 6),PG (oracle),0.2,0.714,0.000
+E2 stream (coverage at k >= 6),PG (oracle),0.5,0.755,0.232
+E2 stream (coverage at k >= 6),"5-NN, oracle history",0.0,0.790,0.000
+E2 stream (coverage at k >= 6),"5-NN, oracle history",0.2,0.790,0.006
+E2 stream (coverage at k >= 6),"5-NN, oracle history",0.5,0.800,0.208
+E2 stream (coverage at k >= 6),PG (Hybrid),0.0,0.644,0.129
+E2 stream (coverage at k >= 6),PG (Hybrid),0.2,0.647,0.152
+E2 stream (coverage at k >= 6),PG (Hybrid),0.5,0.678,0.373
+E2 stream (coverage at k >= 6),"5-NN, Hybrid history",0.0,0.798,0.129
+E2 stream (coverage at k >= 6),"5-NN, Hybrid history",0.2,0.799,0.136
+E2 stream (coverage at k >= 6),"5-NN, Hybrid history",0.5,0.812,0.323

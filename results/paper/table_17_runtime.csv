@@ -1,0 +1,8 @@
+architecture,context_tokens,tag,parameters,quantization,intent_resident_GiB,intent_vram_GiB,direct_resident_GiB,direct_vram_GiB
+qwen35,262144,qwen3.5:0.8b,752.39M,Q8_0,0.50,0.50,0.50,0.50
+qwen35,262144,qwen3.5:2b,1.9B,Q8_0,2.18,2.18,2.19,2.19
+qwen3,262144,qwen3:4b,4.0B,Q4_K_M,2.68,2.68,2.82,2.82
+qwen35,262144,qwen3.5:9b,9.0B,Q4_K_M,5.16,5.16,5.19,5.19
+qwen35,262144,qwen3.8:27b-q8_0,27.3B,Q8_0,26.02,26.02,26.08,26.08
+gemma3,32768,gemma3:1b,999.89M,Q4_K_M,0.82,0.82,0.82,0.82
+gemma3n,32768,gemma3n:e2b,4.5B,Q4_K_M,2.21,2.21,2.21,2.21

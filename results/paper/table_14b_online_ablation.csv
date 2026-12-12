@@ -1,0 +1,13 @@
+variant,e2_coverage_6plus,e2_open_paths,e5a_coverage,e5a_exposed_interactions,e5a_floor_interactions
+Full system,0.644,4,0.685,1.35,0.00
+gamma=0.85,0.686,0,0.661,1.40,0.00
+gamma=1.00,0.607,4,0.600,1.25,0.00
+Tightening weight 2,0.644,4,0.715,1.35,0.00
+Tightening weight 4,0.644,4,0.670,1.35,0.00
+Variance cap 0.01,0.624,4,0.685,1.35,0.00
+Variance cap 0.02,0.644,4,0.685,1.35,0.00
+Variance cap 0.06,0.644,4,0.685,1.35,0.00
+No variance gate,0.644,4,0.685,1.35,0.00
+Keep by mean >= 0.5,0.880,14,0.899,3.35,0.00
+Keep weight zero,0.839,5,0.859,1.70,0.00
+No hard floor,0.644,4,0.685,1.35,8.30
